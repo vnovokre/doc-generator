@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/layout.tsx","./src/auth.tsx","./src/main.tsx","./src/editor/fieldextension.ts","./src/editor/indentextension.ts","./src/editor/templateeditor.tsx","./src/pages/admintemplateedit.tsx","./src/pages/admintemplates.tsx","./src/pages/adminusers.tsx","./src/pages/login.tsx","./src/pages/userfill.tsx","./src/pages/usertemplates.tsx"],"version":"5.9.3"}

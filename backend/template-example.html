@@ -1,0 +1,49 @@
+<!--
+  Поля формы (formSchema) для админки:
+  fromName, fromAddress, date, toName, toAddress, fullName, requestSubject, requestBody, phone, email
+-->
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body { font-family: 'Times New Roman', serif; font-size: 12pt; line-height: 1.5; margin: 0; padding: 0; }
+    .header { text-align: right; margin-bottom: 2em; }
+    .title { text-align: center; font-weight: bold; font-size: 14pt; margin-bottom: 1.5em; }
+    .block { margin-bottom: 1em; text-align: justify; }
+    .field { text-decoration: underline; }
+    .sign { margin-top: 2em; }
+    .sign-line { border-bottom: 1px solid #000; width: 200px; display: inline-block; margin-left: 8px; }
+  </style>
+</head>
+<body>
+  <div class="header">
+    От кого: {{ fromName }}<br>
+    {{ fromAddress }}<br>
+    Дата: {{ date }}
+  </div>
+
+  <div class="header">
+    Кому: {{ toName }}<br>
+    {{ toAddress }}
+  </div>
+
+  <div class="title">Заявление</div>
+
+  <div class="block">
+    Я, <span class="field">{{ fullName }}</span>, прошу рассмотреть вопрос о <span class="field">{{ requestSubject }}</span>.
+  </div>
+
+  <div class="block">
+    {{ requestBody }}
+  </div>
+
+  <div class="block">
+    Контактный телефон: {{ phone }}. Электронная почта: {{ email }}.
+  </div>
+
+  <div class="sign">
+    Подпись: <span class="sign-line">{{ fullName }}</span>
+  </div>
+</body>
+</html>

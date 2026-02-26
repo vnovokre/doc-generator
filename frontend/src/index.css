@@ -1,0 +1,31 @@
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, sans-serif;
+  font-size: 14px;
+  color: #1a1a1a;
+  background: #f5f5f5;
+}
+#root {
+  min-height: 100vh;
+}
+
+.template-edit-page {
+  max-width: 210mm;
+  margin: 0 auto;
+}
+a {
+  color: #2563eb;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+input, select, textarea, button {
+  font: inherit;
+}
+button {
+  cursor: pointer;
+}
